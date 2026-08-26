@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#efe6d7">
+<meta name="description" content="每天完成一個舒服的健康微行動，每 3 個有效簽到日解鎖一張精美健康隨身卡。">
+<meta property="og:title" content="健康結緣微智伴｜每日簽到 × 健康收藏卡">
+<meta property="og:description" content="健康行動 → 簽到 → 收藏 → 分享。每天一小步，每 3 次簽到解鎖一張健康隨身卡。">
+<meta property="og:image" content="assets/og/og-cover.jpg">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="assets/css/app.css">
+<title>健康結緣微智伴 v3｜Rewards Edition</title>
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <button class="brand" data-view="home" aria-label="回首頁"><span class="brand-mark">✦</span><span><b>健康結緣微智伴</b><small>Rewards Edition · v3</small></span></button>
+    <button class="icon-btn" id="settingsBtn" aria-label="設定">⚙</button>
+  </header>
+
+  <main>
+    <section class="view active" id="view-home" aria-labelledby="homeTitle">
+      <div class="hero-card">
+        <div class="hero-glow"></div>
+        <div class="eyebrow">健康靈感 × 自我節奏</div>
+        <h1 id="homeTitle">今天，只完成一件<br>對身體友善的事。</h1>
+        <p>一天最多計入 1 次有效簽到；每累積 <b>3 個不同日期</b> 的簽到，就解鎖 1 張健康隨身收藏卡。</p>
+        <div class="cycle-card">
+          <div>
+            <small>本輪收藏進度</small>
+            <strong id="cycleText">0 / 3</strong>
+          </div>
+          <div class="cycle-ring" id="cycleRing"><span id="cycleRingText">0/3</span></div>
+        </div>
+        <div class="progress"><span id="cycleProgress"></span></div>
+        <button class="primary big" id="checkinBtn">✓ 開始今日健康簽到</button>
+        <div class="micro-status" id="homeStatus">今天還沒有簽到。</div>
+      </div>
+
+      <section class="next-reward">
+        <div class="section-head"><div><small>下一份結緣禮</small><h2>下一張健康隨身卡</h2></div><button class="text-btn" data-view="collection">查看收藏冊 ›</button></div>
+        <div id="nextRewardCard" class="reward-preview"></div>
+      </section>
+
+      <section class="buddy-card">
+        <div class="buddy-orb">✦</div>
+        <div><small>今日微智伴</small><p id="buddyLine">健康不是完成更多，而是找到可以長久的節奏。</p></div>
+        <button class="mini-btn" id="quickActionBtn">幫我選一個</button>
+      </section>
+
+      <section class="privacy-note"><span>🔒</span><div><b>試行版預設只存在你的裝置</b><p>簽到、回饋與收藏記錄保存在瀏覽器 localStorage，不上傳姓名、健康資料或帳號資訊。</p></div></section>
+    </section>
+
+    <section class="view" id="view-collection" aria-labelledby="collectionTitle">
+      <div class="page-head"><div class="eyebrow">COLLECTION</div><h1 id="collectionTitle">我的健康隨身卡</h1><p>解鎖後可查看深層知識、播放 15 秒微影片，或把精美卡片分享給你關心的人。</p></div>
+      <div class="collection-summary"><div><strong id="unlockCount">0</strong><small>已收藏</small></div><div><strong id="totalCards">4</strong><small>本季卡片</small></div><div><strong id="nextUnlockNeed">3</strong><small>距下張</small></div></div>
+      <div class="card-grid" id="cardGrid"></div>
+    </section>
+
+    <section class="view" id="view-journal" aria-labelledby="journalTitle">
+      <div class="page-head"><div class="eyebrow">MY RHYTHM</div><h1 id="journalTitle">我的簽到紀錄</h1><p>只記錄「有做到」，不做壓力式連續打卡。</p></div>
+      <div class="journal-stats"><div><strong id="statDays">0</strong><small>有效簽到日</small></div><div><strong id="statCycles">0</strong><small>完成循環</small></div><div><strong id="statCards">0</strong><small>已解鎖卡</small></div></div>
+      <div id="journalList" class="journal-list"></div>
+      <div class="journal-actions"><button class="secondary" id="exportBtn">⇩ 匯出備份</button><label class="secondary file-label">⇧ 匯入備份<input id="importInput" type="file" accept="application/json"></label></div>
+    </section>
+
+    <section class="view" id="view-guide" aria-labelledby="guideTitle">
+      <div class="page-head"><div class="eyebrow">HOW IT WORKS</div><h1 id="guideTitle">小白也會用</h1><p>一個核心流程，最多三步。</p></div>
+      <div class="guide-steps">
+        <article><span>1</span><div><h3>做一個健康微行動</h3><p>呼吸、補水、輕走、舒展，選今天最舒服的一件。</p></div></article>
+        <article><span>2</span><div><h3>回饋今天的感受</h3><p>舒服／普通／太累。微智伴把「不勉強」放在完成之前。</p></div></article>
+        <article><span>3</span><div><h3>3 個簽到日解鎖收藏卡</h3><p>卡片可以收藏、看 15 秒微影片，也可以分享給朋友一起健康把關。</p></div></article>
+      </div>
+      <div class="safety-panel"><h3>健康守門</h3><p>本 App 為一般健康教育與習慣養成，不提供診斷或治療。正在服藥者請勿因網路健康內容自行停藥或改藥。出現胸痛、明顯呼吸困難、暈眩、突然無力或其他急性症狀時，停止活動並尋求醫療協助。</p></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="主要導覽">
+    <button class="active" data-view="home"><span>⌂</span>今日</button>
+    <button data-view="collection"><span>◇</span>收藏</button>
+    <button data-view="journal"><span>▤</span>紀錄</button>
+    <button data-view="guide"><span>?</span>說明</button>
+  </nav>
+</div>
+
+<!-- checkin -->
+<div class="overlay" id="checkinOverlay" role="dialog" aria-modal="true" aria-labelledby="checkinTitle">
+ <article class="sheet">
+  <header class="sheet-head"><div><div class="eyebrow">DAILY CHECK-IN</div><h2 id="checkinTitle">今天想做哪一件？</h2><p>選最容易完成的，不必選最厲害的。</p></div><button class="close" data-close="checkinOverlay">×</button></header>
+  <div class="action-grid" id="actionGrid"></div>
+  <section class="action-runner" id="actionRunner" hidden>
+    <div class="timer-ring" id="timerRing"><div><strong id="timerValue">60</strong><small id="timerUnit">秒</small></div></div>
+    <h3 id="runnerTitle">微行動</h3><p id="runnerHint"></p>
+    <div class="runner-buttons"><button class="primary" id="startTimerBtn">▶ 開始</button><button class="secondary" id="skipTimerBtn">我已完成</button></div>
+  </section>
+  <section class="feedback" id="feedbackSection" hidden>
+    <div class="spark">✨</div><h3>完成了。今天感覺如何？</h3><p>回饋不是評分，而是讓下一次更適合你。</p>
+    <div class="feedback-grid"><button data-feel="舒服">🙂<b>舒服</b><small>可以繼續</small></button><button data-feel="普通">😌<b>普通</b><small>今天剛剛好</small></button><button data-feel="太累">🌙<b>太累</b><small>下次再輕一點</small></button></div>
+  </section>
+ </article>
+</div>
+
+<!-- unlock -->
+<div class="overlay" id="unlockOverlay" role="dialog" aria-modal="true" aria-labelledby="unlockTitle">
+ <article class="sheet unlock-sheet"><button class="close floating" data-close="unlockOverlay">×</button><div class="confetti" aria-hidden="true"></div><div class="eyebrow">REWARD UNLOCKED</div><h2 id="unlockTitle">健康隨身卡已解鎖</h2><p>謝謝你連續把健康放回生活裡。這張卡也可以送給你關心的人。</p><div class="unlock-stage"><img id="unlockImage" alt="新解鎖健康收藏卡"></div><div class="unlock-actions"><button class="primary" id="unlockDetailBtn">查看收藏卡</button><button class="secondary" id="unlockShareBtn">↗ 分享給朋友</button></div></article>
+</div>
+
+<!-- card detail -->
+<div class="overlay" id="cardOverlay" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
+ <article class="sheet card-sheet"><header class="sheet-head"><div><div class="eyebrow">HEALTH POCKET CARD</div><h2 id="cardTitle">健康收藏卡</h2><p id="cardSubtitle"></p></div><button class="close" data-close="cardOverlay">×</button></header><div class="card-detail-image"><img id="cardDetailImage" alt="健康隨身卡"></div><div class="card-tabs"><button class="active" data-cardtab="tips">知識重點</button><button data-cardtab="source">可信來源</button></div><div id="cardTips" class="card-info"></div><div id="cardSource" class="card-info" hidden></div><div class="card-actions"><button class="primary" id="playStoryBtn">▶ 播放 15 秒微影片</button><button class="secondary" id="shareCardBtn">↗ 分享卡片</button></div></article>
+</div>
+
+<!-- story -->
+<div class="story-overlay" id="storyOverlay" aria-hidden="true"><button class="story-close" id="storyClose">×</button><div class="story-frame"><video id="storyVideo" playsinline muted controls hidden></video><img id="storyImage" alt=""><div class="story-shade"></div><div class="story-copy"><small id="storyLabel"></small><h2 id="storyText"></h2></div><div class="story-progress"><span id="storyProgress"></span></div><div class="story-count">15 秒健康微影片</div></div></div>
+
+<!-- settings -->
+<div class="overlay" id="settingsOverlay" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+ <article class="sheet"><header class="sheet-head"><div><div class="eyebrow">SETTINGS</div><h2 id="settingsTitle">設定</h2><p>顯示、提醒與資料都由你控制。</p></div><button class="close" data-close="settingsOverlay">×</button></header><div class="settings-list">
+  <section><h3>顯示</h3><div class="segmented" id="themeSegment"><button data-theme="light">明亮</button><button data-theme="dark">深色</button><button data-theme="contrast">高對比</button></div><div class="segmented" id="fontSegment"><button data-font="1">標準字</button><button data-font="1.12">大字</button><button data-font="1.24">特大字</button></div></section>
+  <section><h3>每日提醒</h3><p>靜態網頁無法保證關閉後背景推播；最穩定的免後端方式，是把每日提醒加入手機／電腦行事曆。</p><label class="time-row">提醒時間 <input id="reminderTime" type="time" value="08:30"></label><button class="secondary full" id="icsBtn">加入每日健康簽到提醒（.ics）</button></section>
+  <section><h3>安裝到手機</h3><p>Netlify HTTPS 部署後可作為 PWA 使用。支援的瀏覽器會出現安裝按鈕。</p><button class="secondary full" id="installBtn" disabled>此瀏覽器暫無安裝提示</button></section>
+  <section class="demo-only" id="demoTools" hidden><h3>沙盤測試工具</h3><p>只有網址加上 <code>?demo=1</code> 時顯示，不會出現在一般分享網址。</p><button class="secondary full" id="demoAddBtn">模擬增加 1 個過往簽到日</button><button class="danger full" id="demoResetBtn">重置本機測試資料</button></section>
+ </div></article>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/cards.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

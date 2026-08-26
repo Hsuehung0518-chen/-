@@ -1,0 +1,151 @@
+{
+  "name": "健康結緣微智伴 v3 Rewards Edition",
+  "generated": "2026-08-26",
+  "files": [
+    {
+      "path": ".github/workflows/quality-gate.yml",
+      "bytes": 760,
+      "sha256": "589b6c9e9069a1cdac11ff07515491e520b70c7c70b011a02817b82452e02b27"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "DEPLOY_NETLIFY.md",
+      "bytes": 1971,
+      "sha256": "f3e8d62ff73d2279777f0f3b600a0050026b495a7483d19208ecf46af1719797"
+    },
+    {
+      "path": "QA_CHECKLIST.md",
+      "bytes": 1000,
+      "sha256": "05a9058b08202910f8a5c35a5e746a686b2149f8a21c1a60f9c1f80e89d0a96b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1834,
+      "sha256": "edef5054e2b13e9aa28825bedd67cd62894174048396ddd5f6ffe3caede77df7"
+    },
+    {
+      "path": "SECURITY_NOTES.md",
+      "bytes": 713,
+      "sha256": "c42fbc0a83ff7c035d6ef21cc87578fe341e6a790fc50993a118cf119d2973d2"
+    },
+    {
+      "path": "_headers",
+      "bytes": 273,
+      "sha256": "c64c82f67591f6d750a5bc2f67e9e8c4b53baf75154585d8dc7bb8d313d510f0"
+    },
+    {
+      "path": "_redirects",
+      "bytes": 19,
+      "sha256": "6036983e5fc00f0169c9e939b1816ed771eee00e27f2fcc517b819041460b9ef"
+    },
+    {
+      "path": "assets/cards/card-04.webp",
+      "bytes": 159528,
+      "sha256": "09193cd6d4021322a57a7007b375c585a62945c4a0c03bdb4413d713c0241cce"
+    },
+    {
+      "path": "assets/cards/card-05.webp",
+      "bytes": 144428,
+      "sha256": "e4bf5655e59d6a2eaf6b1fcc32356cdf44fd5ee5e5456a8b909ce05304177379"
+    },
+    {
+      "path": "assets/cards/card-06.webp",
+      "bytes": 154412,
+      "sha256": "217906445e6a7a4eb0d43f9d20a203e3e5f1aa9399d181d35a4e8fecdaa17ba7"
+    },
+    {
+      "path": "assets/cards/card-07.webp",
+      "bytes": 142808,
+      "sha256": "7c75249fa262f9dc691c93dd2c332dbfac92d1a63da6a440cc1a88e09d8b4e90"
+    },
+    {
+      "path": "assets/cards/full/card-04.png",
+      "bytes": 2322216,
+      "sha256": "719ba613462ca2cf759e93cdc3ee8d177748566933c796289ccb61640ae219bb"
+    },
+    {
+      "path": "assets/cards/full/card-05.png",
+      "bytes": 2138862,
+      "sha256": "53ac447409220828c250000deefe011b72c49507fc06d15a1d96a07045cf7b93"
+    },
+    {
+      "path": "assets/cards/full/card-06.png",
+      "bytes": 2207305,
+      "sha256": "f433cbe78ea31a23f9a4b67eb23198976c2590eec25ff7e98bb43c965cdce6c3"
+    },
+    {
+      "path": "assets/cards/full/card-07.png",
+      "bytes": 2125381,
+      "sha256": "99ad118a2ee0cf73551a1f0fb94f0d7eebf9fb64bb883a6971b1b3e2d60c7220"
+    },
+    {
+      "path": "assets/css/app.css",
+      "bytes": 17335,
+      "sha256": "7df892dcc53eaf9339f6c0d9445e0e69c7a48bd5ec0e2ecd3f4f0c2236bd766b"
+    },
+    {
+      "path": "assets/icons/icon-192.png",
+      "bytes": 1826,
+      "sha256": "d30e50fde10b0f54a66f5bb341366f0910c272b945f4ae8ab8f5c93602e3cd38"
+    },
+    {
+      "path": "assets/icons/icon-512.png",
+      "bytes": 5058,
+      "sha256": "1a4118967cb17620061a6ae0643ca9d7437520ddc5262639a159623e61a2f069"
+    },
+    {
+      "path": "assets/icons/maskable-512.png",
+      "bytes": 5058,
+      "sha256": "1a4118967cb17620061a6ae0643ca9d7437520ddc5262639a159623e61a2f069"
+    },
+    {
+      "path": "assets/js/app.js",
+      "bytes": 16686,
+      "sha256": "6ce29f8f90c308030065e27a1e01904da530e90871ab25704a54f0e84cc4c34e"
+    },
+    {
+      "path": "assets/js/cards.js",
+      "bytes": 3402,
+      "sha256": "13ccd1364121fe6a1bfbb2543648fc7c79d05baa4be5ee0d80e66f1403b582da"
+    },
+    {
+      "path": "assets/og/og-cover.jpg",
+      "bytes": 127225,
+      "sha256": "81271038181980df2a45ebbf6c9b7782dba4688e818f1eb704cf861f4f2c0901"
+    },
+    {
+      "path": "assets/videos/README.md",
+      "bytes": 545,
+      "sha256": "f7e25770bb3a581b2242ed00ed7e2f09068dcd398377591a81b852fd42b83fac"
+    },
+    {
+      "path": "index.html",
+      "bytes": 11541,
+      "sha256": "eafc9198c23c19eac011e854cfaf0cca9d4ed69118ae1a1677aa58bf0564930c"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 740,
+      "sha256": "10d2f27b9d12c11ef1fd391e5c7804d426ec31c771f0b12aa3c7c6768571afa3"
+    },
+    {
+      "path": "netlify.toml",
+      "bytes": 516,
+      "sha256": "00987d4d02f1afced2dafd47864ad91e883c81979f7cf170f0be1361b891f4a9"
+    },
+    {
+      "path": "offline.html",
+      "bytes": 713,
+      "sha256": "bfe0563e3819d40ac96c878a22af7eac1bedbabf1ba312ccf19fb72339909035"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 921,
+      "sha256": "a32de5822d66cbd80d20b7af34bfb5986e9ecf34b45bbb8ca6f2e610b974cb8c"
+    }
+  ]
+}
